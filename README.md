@@ -1,7 +1,13 @@
 # PhishingGuard
 
-PhishGuard analyzes pasted email text with a TF-IDF and Logistic Regression model,
+PhishingGuard analyzes pasted email text with a TF-IDF and Logistic Regression model,
 then reports rule-based explanations for suspicious patterns and URLs.
+
+## Award
+
+Winner of **Best Open Source use of AI** at **CruzHacks Hacktoberfest 2026** (UC Santa Cruz).
+
+- CruzHacks announcement: [Instagram](https://www.instagram.com/p/DfIKJBQmYRo/?img_index=2) | [Facebook](https://www.facebook.com/CruzHacks/posts/congratulations-to-all-our-wonderful-2026-hacktoberfest-winners-best-use-of-gemm/1774011154734478/)
 
 ## Train the email model
 
